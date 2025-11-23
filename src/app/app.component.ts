@@ -1,13 +1,14 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  imports: [CommonModule, RouterOutlet],
+  template: `
+    <h1>Практична робота №8 — Розширена навігація</h1>
+    <router-outlet></router-outlet>
+  `
 })
-export class AppComponent {
-  title = 'pr-08-advanced-routing';
-}
+export class AppComponent {}
